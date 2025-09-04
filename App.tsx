@@ -96,7 +96,7 @@ const App: React.FC = () => {
   const deleteTask = (id: string) => {
     Alert.alert(
       'Delete Task',
-      'Are you sure you want to delete this task?',
+      'Are you sure you want to delete this task ?',
       [
         { text: 'Cancel', style: 'cancel' },
         {
